@@ -1,4 +1,4 @@
-# workchats-com
+# Workchats
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,141 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-workchats-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://workchats.com/
+Workchats provides a unified business communication platform that combines team messaging, voice and video meetings, file sharing, and cross‑workspace search in a single application. It is offered to teams of any size, including distributed, field, studio, agency, and healthcare teams, with a free tier for up to five members and paid plans for larger organizations.
+
+**Areas:** Business Communication · Team Messaging · File Sharing · Distributed Teams · Field Teams · Studios & Agencies · Healthcare
+
+## Workchats on APIs.io
+
+Everything profiled for Workchats is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/workchats-com/](https://apis.io/providers/workchats-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Workchats API](https://apis.io/apis/workchats-com/workchats-api/) — API reference for Workchats, documented at the developer portal.
+- [Workchats API](https://apis.io/apis/workchats-com/workchats-com-api/) — Workchats API as documented publicly. Contract generated from the documentation by API Evangelist (2026-11-29); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Workchats Com Webhooks](https://apis.io/asyncapis/workchats-com/workchats-com-webhooks/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetV1AuthTestResponse](https://apis.io/schemas/workchats-com/workchats-com-get-v1-auth-test-response/)
+- [GetV1UsersIdResponse](https://apis.io/schemas/workchats-com/workchats-com-get-v1-users-id-response/)
+- [GetV1UsersResponse](https://apis.io/schemas/workchats-com/workchats-com-get-v1-users-response/)
+- [PostOauthRevokeResponse](https://apis.io/schemas/workchats-com/workchats-com-post-oauth-revoke-response/)
+- [PostOauthTokenResponse](https://apis.io/schemas/workchats-com/workchats-com-post-oauth-token-response/)
+- [PostV1MessagesResponse](https://apis.io/schemas/workchats-com/workchats-com-post-v1-messages-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Workchats Com Context](https://apis.io/jsonld/workchats-com/workchats-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Workchats API Rules](https://apis.io/rules/workchats-com/workchats-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Workchats Authentication](https://apis.io/security/workchats-com/workchats-com-authentication/)
+- [Workchats Domain Security](https://apis.io/security/workchats-com/workchats-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Workchats Plans Pricing](https://apis.io/plans/workchats-com/workchats-com-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Workchats Rate Limits](https://apis.io/rate-limits/workchats-com/workchats-com-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://workchats.com/)
+- [Documentation](https://developers.workchats.com/)
+- [Getting started](https://developers.workchats.com/getting-started/quickstart)
+- [API reference](https://developers.workchats.com/reference/scopes)
+- [Pricing](https://www.workchats.com/pricing)
+- [Changelog](https://developers.workchats.com/changelog)
+- [Blog](https://www.workchats.com/blog)
+- [Terms of service](https://www.workchats.com/terms-conditions)
+- [Privacy policy](https://www.workchats.com/privacy-policy)
+
+## API Evangelist rating
+
+**Kin Score 61.8** — strong · rubric 0.30.0 · scored 2026-11-29
+
+| Facet | Score |
+|---|---|
+| Discoverability | 64.3 |
+| Contract quality | 64.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 54.3 |
+| Developer ergonomics | 52.4 |
+| Access clarity | 59.1 |
+
+**Agent readiness 34.6** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | documented (partial credit) |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | verified |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 14.8** — Health
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/workchats-com/](https://apis.io/providers/workchats-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Workchats: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/workchats-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
